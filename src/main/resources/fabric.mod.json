@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "netprodis",
+  "version": "${version}",
+  "name": "Network Protocol Disconnect (UNOFFICIAL)",
+  "description": "Keep client play sessions open when a scheduled packet handler throws.",
+  "authors": [
+    "Mobilelize",
+    "JustHari01"
+  ],
+  "contact": {
+    "sources": "https://github.com/JustHari01/Network-Protocol-Disconnect-1.20.1-Fabric-Backport",
+    "issues": "https://github.com/JustHari01/Network-Protocol-Disconnect-1.20.1-Fabric-Backport/issues"
+  },
+  "license": "MIT",
+  "icon": "assets/netprodis/icon.png",
+  "environment": "client",
+  "mixins": [
+    "netprodis.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.14",
+    "minecraft": "1.20.1",
+    "java": ">=17",
+    "fabric-api": "*"
+  }
+}
