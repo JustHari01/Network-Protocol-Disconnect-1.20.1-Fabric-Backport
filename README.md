@@ -8,4 +8,3 @@ Install Fabric Loader and Fabric API for Minecraft 1.20.1 and Java 17 or newer. 
 
 The original MIT license is included in LICENSE. This port is unofficial.
 
-AI assistance was used for the compatibility changes and documentation.
